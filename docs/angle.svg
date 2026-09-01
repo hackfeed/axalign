@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620"
+     font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <defs>
+    <marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/>
+    </marker>
+    <marker id="af" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e5534b"/>
+    </marker>
+  </defs>
+
+  <text x="310" y="30" text-anchor="middle" fill="#8b949e">
+    горизонтальная плоскость, перпендикулярная оси Z
+  </text>
+
+  <ellipse cx="150" cy="230" rx="0" ry="0"/>
+  <line x1="150" y1="230" x2="470" y2="230" stroke="#8b949e" stroke-width="2" marker-end="url(#an)"/>
+  <line x1="150" y1="230" x2="150" y2="80" stroke="#8b949e" stroke-width="2" marker-end="url(#an)"/>
+  <text x="478" y="235" fill="#8b949e">e1</text>
+  <text x="150" y="68" text-anchor="middle" fill="#8b949e">e2</text>
+
+  <line x1="150" y1="230" x2="379" y2="98" stroke="#e5534b" stroke-width="2.5" marker-end="url(#af)"/>
+  <text x="390" y="94" fill="#e5534b">f — нос машины</text>
+
+  <path d="M210,230 A 60,60 0 0 0 202,200" fill="none" stroke="#e5534b" stroke-width="2"/>
+  <text x="219" y="216" fill="#e5534b">t</text>
+
+  <circle cx="150" cy="230" r="4" fill="#8b949e"/>
+
+  <text x="310" y="300" text-anchor="middle" fill="#8b949e">
+    вертикаль уже известна, поэтому неизвестен ровно один угол t
+  </text>
+</svg>

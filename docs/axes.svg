@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760"
+     font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <defs>
+    <marker id="rx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e5534b"/>
+    </marker>
+    <marker id="ry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3fb950"/>
+    </marker>
+    <marker id="rz" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#539bf5"/>
+    </marker>
+  </defs>
+
+  <text x="190" y="34" text-anchor="middle" fill="#8b949e">оси машины, вид сверху</text>
+  <text x="570" y="34" text-anchor="middle" fill="#8b949e">оси датчика</text>
+
+  <!-- машина -->
+  <path d="M158,128 q32,-26 64,0 v122 q-32,20 -64,0 z" fill="none" stroke="#8b949e" stroke-width="2"/>
+  <path d="M164,158 h52" stroke="#8b949e" stroke-width="1.5" opacity="0.6"/>
+  <line x1="190" y1="190" x2="190" y2="84" stroke="#e5534b" stroke-width="2.5" marker-end="url(#rx)"/>
+  <line x1="190" y1="190" x2="84" y2="190" stroke="#3fb950" stroke-width="2.5" marker-end="url(#ry)"/>
+  <circle cx="190" cy="190" r="9" fill="none" stroke="#539bf5" stroke-width="2.5"/>
+  <circle cx="190" cy="190" r="2.5" fill="#539bf5"/>
+  <text x="190" y="72" text-anchor="middle" fill="#e5534b">X вперёд</text>
+  <text x="76" y="195" text-anchor="end" fill="#3fb950">Y влево</text>
+  <text x="244" y="196" fill="#539bf5">Z вверх, на читателя</text>
+
+  <!-- датчик -->
+  <g transform="rotate(-27 570 190)">
+    <rect x="540" y="164" width="60" height="52" rx="6" fill="none" stroke="#8b949e" stroke-width="2"/>
+  </g>
+  <line x1="570" y1="190" x2="668" y2="146" stroke="#e5534b" stroke-width="2.5" marker-end="url(#rx)"/>
+  <line x1="570" y1="190" x2="492" y2="120" stroke="#3fb950" stroke-width="2.5" marker-end="url(#ry)"/>
+  <line x1="570" y1="190" x2="524" y2="278" stroke="#539bf5" stroke-width="2.5" marker-end="url(#rz)"/>
+  <text x="676" y="142" fill="#e5534b">x</text>
+  <text x="482" y="114" text-anchor="end" fill="#3fb950">y</text>
+  <text x="512" y="296" text-anchor="middle" fill="#539bf5">z</text>
+
+  <text x="380" y="326" text-anchor="middle" fill="#8b949e">
+    одно и то же пространство, разные оси — axalign находит поворот между ними
+  </text>
+</svg>

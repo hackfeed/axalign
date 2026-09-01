@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760"
+     font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <defs>
+    <marker id="g1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/>
+    </marker>
+    <marker id="g2" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M10,0 L0,5 L10,10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <text x="380" y="30" text-anchor="middle" fill="#8b949e">окно 6 секунд, поделённое пополам</text>
+
+  <line x1="80" y1="86" x2="680" y2="86" stroke="#8b949e" stroke-width="2"/>
+  <line x1="80" y1="76" x2="80" y2="96" stroke="#8b949e" stroke-width="2"/>
+  <line x1="380" y1="76" x2="380" y2="96" stroke="#8b949e" stroke-width="2"/>
+  <line x1="680" y1="76" x2="680" y2="96" stroke="#8b949e" stroke-width="2"/>
+  <text x="80" y="66" text-anchor="middle" fill="#8b949e">t0</text>
+  <text x="380" y="66" text-anchor="middle" fill="#8b949e">t1</text>
+  <text x="680" y="66" text-anchor="middle" fill="#8b949e">t2</text>
+
+  <text x="230" y="118" text-anchor="middle" fill="#e5534b">v1 — средняя скорость</text>
+  <text x="530" y="118" text-anchor="middle" fill="#e5534b">v2 — средняя скорость</text>
+
+  <line x1="230" y1="86" x2="230" y2="140" stroke="#8b949e" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="530" y1="86" x2="530" y2="140" stroke="#8b949e" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="234" y1="140" x2="526" y2="140" stroke="#8b949e" stroke-width="2"
+        marker-start="url(#g2)" marker-end="url(#g1)"/>
+  <rect x="352" y="128" width="56" height="24" fill="#8b949e" opacity="0.12" rx="4"/>
+  <text x="380" y="146" text-anchor="middle" fill="#8b949e">T</text>
+  <text x="380" y="172" text-anchor="middle" fill="#8b949e">a вперёд = (v2 − v1) / T</text>
+
+  <text x="380" y="214" text-anchor="middle" fill="#8b949e">
+    с таким весом усредняются показания датчика
+  </text>
+  <path d="M80,300 L380,232 L680,300" fill="none" stroke="#539bf5" stroke-width="2.5"/>
+  <path d="M80,300 L380,232 L680,300 z" fill="#539bf5" opacity="0.12"/>
+  <line x1="80" y1="300" x2="680" y2="300" stroke="#8b949e" stroke-width="2"/>
+  <text x="80" y="322" text-anchor="middle" fill="#8b949e">t0</text>
+  <text x="380" y="322" text-anchor="middle" fill="#8b949e">t1</text>
+  <text x="680" y="322" text-anchor="middle" fill="#8b949e">t2</text>
+</svg>
